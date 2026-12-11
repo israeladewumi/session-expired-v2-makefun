@@ -1,4 +1,10 @@
-"""Write the one-line session-expired rewrite to the entry file."""
+"""Write the one-line session-expired rewrite to the entry file.
+
+Comic mechanism (round-2 iteration): the 11:58 p.m. timestamp makes
+the loss concrete and irreversible, the midnight portal close removes
+any chance to retype, and the blank-form punchline lands last because
+the form kept only the one thing that was never at risk: your name.
+"""
 
 import os
 from pathlib import Path
